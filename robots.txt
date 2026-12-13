@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.amelieatelieraesthetics.co.uk/sitemap.xml
